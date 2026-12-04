@@ -30,7 +30,7 @@
 
 <div align="center">
 
-> 💡 **Mini Paper Series (291 Published Papers)**: Daily research notes and empirical PDF benchmarks analyzing systems architecture, concurrency models, and algorithmic performance across 14 languages.
+> 💡 **Mini Paper Series (292 Published Papers)**: Daily research notes and empirical PDF benchmarks analyzing systems architecture, concurrency models, and algorithmic performance across 14 languages.
 
 <br/>
 
@@ -51,20 +51,20 @@
     <img src="https://img.shields.io/badge/🔍_Master_Algorithmic_Index-Search_All_434%2B_Paradigms_(641_Modules)-0077B5?style=for-the-badge&logo=github&logoColor=white" alt="Master Algorithmic Index" />
   </a>&nbsp;
   <a href="https://myonathanlinkedin.github.io/constellation.html">
-    <img src="https://img.shields.io/badge/🌌_3D_Knowledge_Graph-Explore_641_Stars_%26_291_Pulsars-7C3AED?style=for-the-badge&logo=webgl&logoColor=white" alt="Explore 3D Celestial Knowledge Graph" />
+    <img src="https://img.shields.io/badge/🌌_3D_Knowledge_Graph-Explore_641_Stars_%26_292_Pulsars-7C3AED?style=for-the-badge&logo=webgl&logoColor=white" alt="Explore 3D Celestial Knowledge Graph" />
   </a>&nbsp;
   <a href="https://myonathanlinkedin.github.io/mecha.html">
     <img src="https://img.shields.io/badge/🤖_3D_Gundam--Like_Hangar-Autonomous_3D_Lab-EA580C?style=for-the-badge&logo=blender&logoColor=white" alt="3D Gundam-Like Mecha Engineering Hangar" />
   </a>
 </p>
 
-> 💡 **Portfolio Metric Transparency:** **434+** represents unique foundational CS paradigms (the **`+`** denotes an active autonomous research pipeline continuously ingesting new algorithms). These paradigms expand into **641** cross-language implementations cataloged in the [Master Index](https://github.com/myonathanlinkedin/polyglot-systems-index), **641** verified compilable codebases across 14 dedicated repositories (~45-46 production builds per language repository, e.g., [`rust-algorithms`](https://github.com/myonathanlinkedin/rust-algorithms) with 51 builds), and **291** empirical PDF research papers.
+> 💡 **Portfolio Metric Transparency:** **434+** represents unique foundational CS paradigms (the **`+`** denotes an active autonomous research pipeline continuously ingesting new algorithms). These paradigms expand into **641** cross-language implementations cataloged in the [Master Index](https://github.com/myonathanlinkedin/polyglot-systems-index), **641** verified compilable codebases across 14 dedicated repositories (~45-46 production builds per language repository, e.g., [`rust-algorithms`](https://github.com/myonathanlinkedin/rust-algorithms) with 51 builds), and **292** empirical PDF research papers.
 
 | Architecture Domain | Key Implemented Systems & Primitives | Core Toolchains |
 | :--- | :--- | :---: |
 | ⚡ **Low-Latency & Memory Systems** | • <b>A fast, lock-free approach for efficient parallel counting of occurrences of ...</b><br/>• <b>Haplotype-resolved de novo assembly using phased assembly graphs with hifiasm</b><br/>• <b>Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms...</b> | [`C`](https://github.com/myonathanlinkedin/c-lowlevel-systems) • [`C++`](https://github.com/myonathanlinkedin/cpp-systems-core) • [`Zig`](https://github.com/myonathanlinkedin/zig-systems-lab) |
 | 🌐 **Distributed Consensus & State** | • <b>Bridging Tiled Domain-Specific Languages to CPU Matrix Accelerator via MLIR N...</b><br/>• <b>Finding Structure with Randomness: Probabilistic Algorithms for Constructing ...</b><br/>• <b>Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction</b> | [`Go`](https://github.com/myonathanlinkedin/go-concurrency-lab) • [`Rust`](https://github.com/myonathanlinkedin/rust-algorithms) • [`Java`](https://github.com/myonathanlinkedin/java-enterprise-patterns) |
-| 🏢 **Enterprise Systems & Cloud Backends** | • <b>Advances and Open Problems in Federated Learning</b><br/>• <b>The emerging field of signal processing on graphs</b><br/>• <b>GROMACS 4: Algorithms for Highly Efficient, Load-Balanced, and Scalable Molec...</b> | [`C# (.NET)`](https://github.com/myonathanlinkedin/csharp-enterprise-lab) • [`Java`](https://github.com/myonathanlinkedin/java-enterprise-patterns) • [`PHP`](https://github.com/myonathanlinkedin/php-backend-core) |
+| 🏢 **Enterprise Systems & Cloud Backends** | • <b>The emerging field of signal processing on graphs</b><br/>• <b>GROMACS 4: Algorithms for Highly Efficient, Load-Balanced, and Scalable Molec...</b><br/>• <b>Randomized Preconditioned Hard Thresholding Pursuit for Sparse Approximation</b> | [`C# (.NET)`](https://github.com/myonathanlinkedin/csharp-enterprise-lab) • [`Java`](https://github.com/myonathanlinkedin/java-enterprise-patterns) • [`PHP`](https://github.com/myonathanlinkedin/php-backend-core) |
 | 📱 **Modern Client Systems & Reactive Runtimes** | • <b>GLI: Graph Learned Index for Dynamic Graph Search</b><br/>• <b>Diffusion probabilistic model for Tibetan painted sketch extraction</b><br/>• <b>Algorithms with predictions</b> | [`Swift`](https://github.com/myonathanlinkedin/swift-systems-lab) • [`Kotlin`](https://github.com/myonathanlinkedin/kotlin-systems-core) • [`TypeScript`](https://github.com/myonathanlinkedin/typescript-design-patterns) |
 | 🧠 **Computational Systems & Discrete Mathematics** | • <b>Deterministic Combinatorial k-Dyck Edit Distance in O(n)+widetilde O (k³⁾ Time)</b><br/>• <b>One Helicity Flip and the Complexity of Gluon and Graviton Tree Amplitudes</b><br/>• <b>The Longest Induced Path Problem: Approximation Hardness, Primal Heuristics, ...</b> | [`Python`](https://github.com/myonathanlinkedin/python-advanced-lab) • [`Ruby`](https://github.com/myonathanlinkedin/ruby-algorithms-lab) • [`Haskell`](https://github.com/myonathanlinkedin/haskell-functional-core) |
 
