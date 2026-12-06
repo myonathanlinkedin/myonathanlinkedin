@@ -44,7 +44,7 @@
           <rect width="445" height="7" rx="3.5"/>
         </clipPath>
       </defs>
-      <rect x="0.00" y="0" width="172.22" height="7" fill="#f1e05a" rx="2"/><rect x="172.22" y="0" width="101.90" height="7" fill="#178600" rx="2"/><rect x="274.12" y="0" width="80.99" height="7" fill="#3572A5" rx="2"/><rect x="355.11" y="0" width="35.60" height="7" fill="#3178c6" rx="2"/><rect x="390.71" y="0" width="7.57" height="7" fill="#b07219" rx="2"/><rect x="398.28" y="0" width="6.67" height="7" fill="#dea584" rx="2"/><rect x="404.95" y="0" width="6.67" height="7" fill="#4F5D95" rx="2"/><rect x="411.63" y="0" width="6.23" height="7" fill="#555555" rx="2"/><rect x="417.86" y="0" width="5.79" height="7" fill="#f34b7d" rx="2"/><rect x="423.64" y="0" width="5.34" height="7" fill="#5e5086" rx="2"/><rect x="428.98" y="0" width="5.34" height="7" fill="#F05138" rx="2"/><rect x="434.32" y="0" width="2.67" height="7" fill="#ec915c" rx="2"/><rect x="436.99" y="0" width="2.23" height="7" fill="#00ADD8" rx="2"/><rect x="439.22" y="0" width="2.23" height="7" fill="#701516" rx="2"/>
+      <rect x="0.00" y="0" width="171.77" height="7" fill="#f1e05a" rx="2"/><rect x="171.77" y="0" width="101.46" height="7" fill="#178600" rx="2"/><rect x="273.23" y="0" width="80.99" height="7" fill="#3572A5" rx="2"/><rect x="354.22" y="0" width="35.60" height="7" fill="#3178c6" rx="2"/><rect x="389.82" y="0" width="8.01" height="7" fill="#b07219" rx="2"/><rect x="397.83" y="0" width="6.67" height="7" fill="#dea584" rx="2"/><rect x="404.51" y="0" width="6.67" height="7" fill="#4F5D95" rx="2"/><rect x="411.18" y="0" width="6.67" height="7" fill="#555555" rx="2"/><rect x="417.86" y="0" width="5.79" height="7" fill="#f34b7d" rx="2"/><rect x="423.64" y="0" width="5.34" height="7" fill="#5e5086" rx="2"/><rect x="428.98" y="0" width="5.34" height="7" fill="#F05138" rx="2"/><rect x="434.32" y="0" width="2.67" height="7" fill="#ec915c" rx="2"/><rect x="436.99" y="0" width="2.23" height="7" fill="#00ADD8" rx="2"/><rect x="439.22" y="0" width="2.23" height="7" fill="#701516" rx="2"/>
     </g>
   </g>
 
@@ -54,12 +54,12 @@
             <g transform="translate(0, 0)">
               <circle cx="4" cy="4" r="3.5" fill="#f1e05a"/>
               <text x="14" y="7" fill="#e2e8f0" class="f-mono" font-size="11" font-weight="500">JavaScript</text>
-              <text x="180" y="7" fill="#00f5ff" class="f-mono" font-size="11" font-weight="700" text-anchor="end">38.7%</text>
+              <text x="180" y="7" fill="#00f5ff" class="f-mono" font-size="11" font-weight="700" text-anchor="end">38.6%</text>
             </g>
             <g transform="translate(0, 16)">
               <circle cx="4" cy="4" r="3.5" fill="#178600"/>
               <text x="14" y="7" fill="#e2e8f0" class="f-mono" font-size="11" font-weight="500">C#</text>
-              <text x="180" y="7" fill="#00f5ff" class="f-mono" font-size="11" font-weight="700" text-anchor="end">22.9%</text>
+              <text x="180" y="7" fill="#00f5ff" class="f-mono" font-size="11" font-weight="700" text-anchor="end">22.8%</text>
             </g>
             <g transform="translate(0, 32)">
               <circle cx="4" cy="4" r="3.5" fill="#3572A5"/>
@@ -74,7 +74,7 @@
             <g transform="translate(0, 64)">
               <circle cx="4" cy="4" r="3.5" fill="#b07219"/>
               <text x="14" y="7" fill="#e2e8f0" class="f-mono" font-size="11" font-weight="500">Java</text>
-              <text x="180" y="7" fill="#00f5ff" class="f-mono" font-size="11" font-weight="700" text-anchor="end">1.7%</text>
+              <text x="180" y="7" fill="#00f5ff" class="f-mono" font-size="11" font-weight="700" text-anchor="end">1.8%</text>
             </g>
             <g transform="translate(0, 80)">
               <circle cx="4" cy="4" r="3.5" fill="#dea584"/>
@@ -90,7 +90,7 @@
             <g transform="translate(225, 0)">
               <circle cx="4" cy="4" r="3.5" fill="#555555"/>
               <text x="14" y="7" fill="#e2e8f0" class="f-mono" font-size="11" font-weight="500">C</text>
-              <text x="180" y="7" fill="#00f5ff" class="f-mono" font-size="11" font-weight="700" text-anchor="end">1.4%</text>
+              <text x="180" y="7" fill="#00f5ff" class="f-mono" font-size="11" font-weight="700" text-anchor="end">1.5%</text>
             </g>
             <g transform="translate(225, 16)">
               <circle cx="4" cy="4" r="3.5" fill="#f34b7d"/>
