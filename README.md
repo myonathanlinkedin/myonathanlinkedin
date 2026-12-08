@@ -48,24 +48,24 @@
 
 <p align="center">
   <a href="https://github.com/myonathanlinkedin/polyglot-systems-index">
-    <img src="https://img.shields.io/badge/🔍_Master_Algorithmic_Index-Search_All_464%2B_Paradigms_(671_Modules)-0077B5?style=for-the-badge&logo=github&logoColor=white" alt="Master Algorithmic Index" />
+    <img src="https://img.shields.io/badge/🔍_Master_Algorithmic_Index-Search_All_465%2B_Paradigms_(672_Modules)-0077B5?style=for-the-badge&logo=github&logoColor=white" alt="Master Algorithmic Index" />
   </a>&nbsp;
   <a href="https://myonathanlinkedin.github.io/constellation.html">
-    <img src="https://img.shields.io/badge/🌌_3D_Knowledge_Graph-Explore_671_Stars_%26_305_Pulsars-7C3AED?style=for-the-badge&logo=webgl&logoColor=white" alt="Explore 3D Celestial Knowledge Graph" />
+    <img src="https://img.shields.io/badge/🌌_3D_Knowledge_Graph-Explore_672_Stars_%26_305_Pulsars-7C3AED?style=for-the-badge&logo=webgl&logoColor=white" alt="Explore 3D Celestial Knowledge Graph" />
   </a>&nbsp;
   <a href="https://myonathanlinkedin.github.io/mecha.html">
     <img src="https://img.shields.io/badge/🤖_3D_Gundam--Like_Hangar-Autonomous_3D_Lab-EA580C?style=for-the-badge&logo=blender&logoColor=white" alt="3D Gundam-Like Mecha Engineering Hangar" />
   </a>
 </p>
 
-> 💡 **Portfolio Metric Transparency:** **464+** represents unique foundational CS paradigms (the **`+`** denotes an active autonomous research pipeline continuously ingesting new algorithms). These paradigms expand into **671** cross-language implementations cataloged in the [Master Index](https://github.com/myonathanlinkedin/polyglot-systems-index), **671** verified compilable codebases across 14 dedicated repositories (~47-48 production builds per language repository, e.g., [`rust-algorithms`](https://github.com/myonathanlinkedin/rust-algorithms) with 51 builds), and **305** empirical PDF research papers.
+> 💡 **Portfolio Metric Transparency:** **465+** represents unique foundational CS paradigms (the **`+`** denotes an active autonomous research pipeline continuously ingesting new algorithms). These paradigms expand into **672** cross-language implementations cataloged in the [Master Index](https://github.com/myonathanlinkedin/polyglot-systems-index), **672** verified compilable codebases across 14 dedicated repositories (~48 production builds per language repository, e.g., [`rust-algorithms`](https://github.com/myonathanlinkedin/rust-algorithms) with 51 builds), and **305** empirical PDF research papers.
 
 | Architecture Domain | Key Implemented Systems & Primitives | Core Toolchains |
 | :--- | :--- | :---: |
 | ⚡ **Low-Latency & Memory Systems** | • <b>Efficient Cache Attacks on AES, and Countermeasures</b><br/>• <b>JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation</b><br/>• <b>Boosting Compiler Testing via Compiler Optimization Exploration</b> | [`C`](https://github.com/myonathanlinkedin/c-lowlevel-systems) • [`C++`](https://github.com/myonathanlinkedin/cpp-systems-core) • [`Zig`](https://github.com/myonathanlinkedin/zig-systems-lab) |
 | 🌐 **Distributed Consensus & State** | • <b>3RVAV: A Three-Round Voting and Proof-of-Stake Consensus Protocol with Provab...</b><br/>• <b>Distributed snapshots: determining global states of distributed systems</b><br/>• <b>A Dynamic Adaptive Framework for Practical Byzantine Fault Tolerance Consensu...</b> | [`Go`](https://github.com/myonathanlinkedin/go-concurrency-lab) • [`Rust`](https://github.com/myonathanlinkedin/rust-algorithms) • [`Java`](https://github.com/myonathanlinkedin/java-enterprise-patterns) |
 | 🏢 **Enterprise Systems & Cloud Backends** | • <b>SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees</b><br/>• <b>Algorithms with predictions</b><br/>• <b>Grouped Multilayer Practical Byzantine Fault Tolerance Algorithm</b> | [`C# (.NET)`](https://github.com/myonathanlinkedin/csharp-enterprise-lab) • [`Java`](https://github.com/myonathanlinkedin/java-enterprise-patterns) • [`PHP`](https://github.com/myonathanlinkedin/php-backend-core) |
-| 📱 **Modern Client Systems & Reactive Runtimes** | • <b>Advances and Open Problems in Federated Learning</b><br/>• <b>Hardness of the Bounded-Cost Dynamic Flow Problem in a Fixed Graph</b><br/>• <b>SemMV: Materialized Views for Semantic Query Processing over Evolving Data</b> | [`Swift`](https://github.com/myonathanlinkedin/swift-systems-lab) • [`Kotlin`](https://github.com/myonathanlinkedin/kotlin-systems-core) • [`TypeScript`](https://github.com/myonathanlinkedin/typescript-design-patterns) |
+| 📱 **Modern Client Systems & Reactive Runtimes** | • <b>A review on genetic algorithm: past, present, and future</b><br/>• <b>Advances and Open Problems in Federated Learning</b><br/>• <b>Hardness of the Bounded-Cost Dynamic Flow Problem in a Fixed Graph</b> | [`Swift`](https://github.com/myonathanlinkedin/swift-systems-lab) • [`Kotlin`](https://github.com/myonathanlinkedin/kotlin-systems-core) • [`TypeScript`](https://github.com/myonathanlinkedin/typescript-design-patterns) |
 | 🧠 **Computational Systems & Discrete Mathematics** | • <b>Diffusion probabilistic model for Tibetan painted sketch extraction</b><br/>• <b>The solution of shortest path and critical path in directed graph</b><br/>• <b>Internet of Things: A Survey on Enabling Technologies, Protocols, and Applica...</b> | [`Python`](https://github.com/myonathanlinkedin/python-advanced-lab) • [`Ruby`](https://github.com/myonathanlinkedin/ruby-algorithms-lab) • [`Haskell`](https://github.com/myonathanlinkedin/haskell-functional-core) |
 
 ---
