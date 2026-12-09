@@ -44,7 +44,7 @@
           <rect width="445" height="7" rx="3.5"/>
         </clipPath>
       </defs>
-      <rect x="0.00" y="0" width="172.22" height="7" fill="#f1e05a" rx="2"/><rect x="172.22" y="0" width="101.01" height="7" fill="#178600" rx="2"/><rect x="273.23" y="0" width="80.10" height="7" fill="#3572A5" rx="2"/><rect x="353.33" y="0" width="35.60" height="7" fill="#3178c6" rx="2"/><rect x="388.93" y="0" width="8.01" height="7" fill="#b07219" rx="2"/><rect x="396.94" y="0" width="6.67" height="7" fill="#4F5D95" rx="2"/><rect x="403.62" y="0" width="6.67" height="7" fill="#dea584" rx="2"/><rect x="410.29" y="0" width="6.23" height="7" fill="#555555" rx="2"/><rect x="416.52" y="0" width="5.79" height="7" fill="#f34b7d" rx="2"/><rect x="422.31" y="0" width="5.34" height="7" fill="#ec915c" rx="2"/><rect x="427.65" y="0" width="5.34" height="7" fill="#5e5086" rx="2"/><rect x="432.99" y="0" width="2.67" height="7" fill="#F05138" rx="2"/><rect x="435.66" y="0" width="2.67" height="7" fill="#00ADD8" rx="2"/><rect x="438.33" y="0" width="2.23" height="7" fill="#701516" rx="2"/>
+      <rect x="0.00" y="0" width="172.22" height="7" fill="#f1e05a" rx="2"/><rect x="172.22" y="0" width="101.01" height="7" fill="#178600" rx="2"/><rect x="273.23" y="0" width="80.10" height="7" fill="#3572A5" rx="2"/><rect x="353.33" y="0" width="35.60" height="7" fill="#3178c6" rx="2"/><rect x="388.93" y="0" width="8.01" height="7" fill="#b07219" rx="2"/><rect x="396.94" y="0" width="7.12" height="7" fill="#4F5D95" rx="2"/><rect x="404.06" y="0" width="6.67" height="7" fill="#dea584" rx="2"/><rect x="410.74" y="0" width="6.23" height="7" fill="#555555" rx="2"/><rect x="416.97" y="0" width="5.79" height="7" fill="#f34b7d" rx="2"/><rect x="422.75" y="0" width="5.34" height="7" fill="#ec915c" rx="2"/><rect x="428.09" y="0" width="5.34" height="7" fill="#5e5086" rx="2"/><rect x="433.43" y="0" width="2.67" height="7" fill="#F05138" rx="2"/><rect x="436.10" y="0" width="2.67" height="7" fill="#00ADD8" rx="2"/><rect x="438.77" y="0" width="2.23" height="7" fill="#701516" rx="2"/>
     </g>
   </g>
 
@@ -79,7 +79,7 @@
             <g transform="translate(0, 80)">
               <circle cx="4" cy="4" r="3.5" fill="#4F5D95"/>
               <text x="14" y="7" fill="#e2e8f0" class="f-mono" font-size="11" font-weight="500">PHP</text>
-              <text x="180" y="7" fill="#00f5ff" class="f-mono" font-size="11" font-weight="700" text-anchor="end">1.5%</text>
+              <text x="180" y="7" fill="#00f5ff" class="f-mono" font-size="11" font-weight="700" text-anchor="end">1.6%</text>
             </g>
             <g transform="translate(0, 96)">
               <circle cx="4" cy="4" r="3.5" fill="#dea584"/>
