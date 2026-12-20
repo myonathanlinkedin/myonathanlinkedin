@@ -48,17 +48,17 @@
 
 <p align="center">
   <a href="https://github.com/myonathanlinkedin/polyglot-systems-index">
-    <img src="https://img.shields.io/badge/🔍_Master_Algorithmic_Index-Search_All_553%2B_Paradigms_(760_Modules)-0077B5?style=for-the-badge&logo=github&logoColor=white" alt="Master Algorithmic Index" />
+    <img src="https://img.shields.io/badge/🔍_Master_Algorithmic_Index-Search_All_554%2B_Paradigms_(761_Modules)-0077B5?style=for-the-badge&logo=github&logoColor=white" alt="Master Algorithmic Index" />
   </a>&nbsp;
   <a href="https://myonathanlinkedin.github.io/constellation.html">
-    <img src="https://img.shields.io/badge/🌌_3D_Knowledge_Graph-Explore_760_Stars_%26_353_Pulsars-7C3AED?style=for-the-badge&logo=webgl&logoColor=white" alt="Explore 3D Celestial Knowledge Graph" />
+    <img src="https://img.shields.io/badge/🌌_3D_Knowledge_Graph-Explore_761_Stars_%26_353_Pulsars-7C3AED?style=for-the-badge&logo=webgl&logoColor=white" alt="Explore 3D Celestial Knowledge Graph" />
   </a>&nbsp;
   <a href="https://myonathanlinkedin.github.io/mecha.html">
     <img src="https://img.shields.io/badge/🤖_3D_Gundam--Like_Hangar-Autonomous_3D_Lab-EA580C?style=for-the-badge&logo=blender&logoColor=white" alt="3D Gundam-Like Mecha Engineering Hangar" />
   </a>
 </p>
 
-> 💡 **Portfolio Metric Transparency:** **553+** represents unique foundational CS paradigms (the **`+`** denotes an active autonomous research pipeline continuously ingesting new algorithms). These paradigms expand into **760** cross-language implementations cataloged in the [Master Index](https://github.com/myonathanlinkedin/polyglot-systems-index), **760** verified compilable codebases across 14 dedicated repositories (~54-55 production builds per language repository, e.g., [`rust-algorithms`](https://github.com/myonathanlinkedin/rust-algorithms) with 57 builds), and **353** empirical PDF research papers.
+> 💡 **Portfolio Metric Transparency:** **554+** represents unique foundational CS paradigms (the **`+`** denotes an active autonomous research pipeline continuously ingesting new algorithms). These paradigms expand into **761** cross-language implementations cataloged in the [Master Index](https://github.com/myonathanlinkedin/polyglot-systems-index), **761** verified compilable codebases across 14 dedicated repositories (~54-55 production builds per language repository, e.g., [`rust-algorithms`](https://github.com/myonathanlinkedin/rust-algorithms) with 57 builds), and **353** empirical PDF research papers.
 
 | Architecture Domain | Key Implemented Systems & Primitives | Core Toolchains |
 | :--- | :--- | :---: |
@@ -66,7 +66,7 @@
 | 🌐 **Distributed Consensus & State** | • <b>3RVAV: A Three-Round Voting and Proof-of-Stake Consensus Protocol with Provab...</b><br/>• <b>Optimization of sparse matrix-vector multiplication on emerging multicore pla...</b><br/>• <b>CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels</b> | [`Go`](https://github.com/myonathanlinkedin/go-concurrency-lab) • [`Rust`](https://github.com/myonathanlinkedin/rust-algorithms) • [`Java`](https://github.com/myonathanlinkedin/java-enterprise-patterns) |
 | 🏢 **Enterprise Systems & Cloud Backends** | • <b>Quantum approximate optimization of non-planar graph problems on a planar sup...</b><br/>• <b>Algorithms with predictions</b><br/>• <b>A Survey on Knowledge Graphs: Representation, Acquisition, and Applications</b> | [`C# (.NET)`](https://github.com/myonathanlinkedin/csharp-enterprise-lab) • [`Java`](https://github.com/myonathanlinkedin/java-enterprise-patterns) • [`PHP`](https://github.com/myonathanlinkedin/php-backend-core) |
 | 📱 **Modern Client Systems & Reactive Runtimes** | • <b>StratumEngine: Evolution of Development Priorities in a Key-value Store Servi...</b><br/>• <b>FeynRules 2.0  -  A complete toolbox for tree-level phenomenology</b><br/>• <b>A fast Fourier transform based direct solver for the Helmholtz problem</b> | [`Swift`](https://github.com/myonathanlinkedin/swift-systems-lab) • [`Kotlin`](https://github.com/myonathanlinkedin/kotlin-systems-core) • [`TypeScript`](https://github.com/myonathanlinkedin/typescript-design-patterns) |
-| 🧠 **Computational Systems & Discrete Mathematics** | • <b>Front Cover: Filter‐Sketch: A two‐layer sketch for entropy estimation in the ...</b><br/>• <b>Approximation Algorithms for Graph Burning</b><br/>• <b>DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Mo...</b> | [`Python`](https://github.com/myonathanlinkedin/python-advanced-lab) • [`Ruby`](https://github.com/myonathanlinkedin/ruby-algorithms-lab) • [`Haskell`](https://github.com/myonathanlinkedin/haskell-functional-core) |
+| 🧠 **Computational Systems & Discrete Mathematics** | • <b>A Four-Thirds Upper Bound for Pancake Sorting</b><br/>• <b>Front Cover: Filter‐Sketch: A two‐layer sketch for entropy estimation in the ...</b><br/>• <b>Approximation Algorithms for Graph Burning</b> | [`Python`](https://github.com/myonathanlinkedin/python-advanced-lab) • [`Ruby`](https://github.com/myonathanlinkedin/ruby-algorithms-lab) • [`Haskell`](https://github.com/myonathanlinkedin/haskell-functional-core) |
 
 ---
 
