@@ -30,7 +30,7 @@
 
 <div align="center">
 
-> 💡 **Mini Paper Series (359 Published Papers)**: Daily research notes and empirical PDF benchmarks analyzing systems architecture, concurrency models, and algorithmic performance across 14 languages.
+> 💡 **Mini Paper Series (360 Published Papers)**: Daily research notes and empirical PDF benchmarks analyzing systems architecture, concurrency models, and algorithmic performance across 14 languages.
 
 <br/>
 
@@ -51,22 +51,22 @@
     <img src="https://img.shields.io/badge/🔍_Master_Algorithmic_Index-Search_All_568%2B_Paradigms_(775_Modules)-0077B5?style=for-the-badge&logo=github&logoColor=white" alt="Master Algorithmic Index" />
   </a>&nbsp;
   <a href="https://myonathanlinkedin.github.io/constellation.html">
-    <img src="https://img.shields.io/badge/🌌_3D_Knowledge_Graph-Explore_775_Stars_%26_359_Pulsars-7C3AED?style=for-the-badge&logo=webgl&logoColor=white" alt="Explore 3D Celestial Knowledge Graph" />
+    <img src="https://img.shields.io/badge/🌌_3D_Knowledge_Graph-Explore_775_Stars_%26_360_Pulsars-7C3AED?style=for-the-badge&logo=webgl&logoColor=white" alt="Explore 3D Celestial Knowledge Graph" />
   </a>&nbsp;
   <a href="https://myonathanlinkedin.github.io/mecha.html">
     <img src="https://img.shields.io/badge/🤖_3D_Gundam--Like_Hangar-Autonomous_3D_Lab-EA580C?style=for-the-badge&logo=blender&logoColor=white" alt="3D Gundam-Like Mecha Engineering Hangar" />
   </a>
 </p>
 
-> 💡 **Portfolio Metric Transparency:** **568+** represents unique foundational CS paradigms (the **`+`** denotes an active autonomous research pipeline continuously ingesting new algorithms). These paradigms expand into **775** cross-language implementations cataloged in the [Master Index](https://github.com/myonathanlinkedin/polyglot-systems-index), **775** verified compilable codebases across 14 dedicated repositories (~55-56 production builds per language repository, e.g., [`rust-algorithms`](https://github.com/myonathanlinkedin/rust-algorithms) with 58 builds), and **359** empirical PDF research papers.
+> 💡 **Portfolio Metric Transparency:** **568+** represents unique foundational CS paradigms (the **`+`** denotes an active autonomous research pipeline continuously ingesting new algorithms). These paradigms expand into **775** cross-language implementations cataloged in the [Master Index](https://github.com/myonathanlinkedin/polyglot-systems-index), **775** verified compilable codebases across 14 dedicated repositories (~55-56 production builds per language repository, e.g., [`rust-algorithms`](https://github.com/myonathanlinkedin/rust-algorithms) with 58 builds), and **360** empirical PDF research papers.
 
 | Architecture Domain | Key Implemented Systems & Primitives | Core Toolchains |
 | :--- | :--- | :---: |
-| ⚡ **Low-Latency & Memory Systems** | • <b>Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimat...</b><br/>• <b>Long-Term Memory as a Database Workload: Foundations, Systems, and Research F...</b><br/>• <b>A Class of In-Place Linear Transformations Possessing the Cache-Oblivious Pro...</b> | [`C`](https://github.com/myonathanlinkedin/c-lowlevel-systems) • [`C++`](https://github.com/myonathanlinkedin/cpp-systems-core) • [`Zig`](https://github.com/myonathanlinkedin/zig-systems-lab) |
+| ⚡ **Low-Latency & Memory Systems** | • <b>Long-Term Memory as a Database Workload: Foundations, Systems, and Research F...</b><br/>• <b>A Class of In-Place Linear Transformations Possessing the Cache-Oblivious Pro...</b><br/>• <b>In-DRAM Cache Management for Low Latency and Low Power 3D-Stacked DRAMs</b> | [`C`](https://github.com/myonathanlinkedin/c-lowlevel-systems) • [`C++`](https://github.com/myonathanlinkedin/cpp-systems-core) • [`Zig`](https://github.com/myonathanlinkedin/zig-systems-lab) |
 | 🌐 **Distributed Consensus & State** | • <b>Double locality sensitive hashing Bloom filter for high-dimensional streaming...</b><br/>• <b>Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vect...</b><br/>• <b>Joint Reputation Based Grouping and Hierarchical Byzantine Fault Tolerance Co...</b> | [`Go`](https://github.com/myonathanlinkedin/go-concurrency-lab) • [`Rust`](https://github.com/myonathanlinkedin/rust-algorithms) • [`Java`](https://github.com/myonathanlinkedin/java-enterprise-patterns) |
 | 🏢 **Enterprise Systems & Cloud Backends** | • <b>The ethics of algorithms: Mapping the debate</b><br/>• <b>Knowledge Graphs</b><br/>• <b>Towards tight approximation bounds for graph diameter and eccentricities</b> | [`C# (.NET)`](https://github.com/myonathanlinkedin/csharp-enterprise-lab) • [`Java`](https://github.com/myonathanlinkedin/java-enterprise-patterns) • [`PHP`](https://github.com/myonathanlinkedin/php-backend-core) |
 | 📱 **Modern Client Systems & Reactive Runtimes** | • <b>Randomized Preconditioned Hard Thresholding Pursuit for Sparse Approximation</b><br/>• <b>Better reporting of interventions: template for intervention description and ...</b><br/>• <b>Boosting Compiler Testing via Compiler Optimization Exploration</b> | [`Swift`](https://github.com/myonathanlinkedin/swift-systems-lab) • [`Kotlin`](https://github.com/myonathanlinkedin/kotlin-systems-core) • [`TypeScript`](https://github.com/myonathanlinkedin/typescript-design-patterns) |
-| 🧠 **Computational Systems & Discrete Mathematics** | • <b>Federated Multi-Relational Data Synthesis with Differential Privacy</b><br/>• <b>Finding Structure with Randomness: Probabilistic Algorithms for Constructing ...</b><br/>• <b>Grouped Multilayer Practical Byzantine Fault Tolerance Algorithm</b> | [`Python`](https://github.com/myonathanlinkedin/python-advanced-lab) • [`Ruby`](https://github.com/myonathanlinkedin/ruby-algorithms-lab) • [`Haskell`](https://github.com/myonathanlinkedin/haskell-functional-core) |
+| 🧠 **Computational Systems & Discrete Mathematics** | • <b>Federated Multi-Relational Data Synthesis with Differential Privacy</b><br/>• <b>Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimat...</b><br/>• <b>Finding Structure with Randomness: Probabilistic Algorithms for Constructing ...</b> | [`Python`](https://github.com/myonathanlinkedin/python-advanced-lab) • [`Ruby`](https://github.com/myonathanlinkedin/ruby-algorithms-lab) • [`Haskell`](https://github.com/myonathanlinkedin/haskell-functional-core) |
 
 ---
 
