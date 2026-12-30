@@ -30,7 +30,7 @@
 
 <div align="center">
 
-> 💡 **Mini Paper Series (387 Published Papers)**: Daily research notes and empirical PDF benchmarks analyzing systems architecture, concurrency models, and algorithmic performance across 14 languages.
+> 💡 **Mini Paper Series (388 Published Papers)**: Daily research notes and empirical PDF benchmarks analyzing systems architecture, concurrency models, and algorithmic performance across 14 languages.
 
 <br/>
 
@@ -51,21 +51,21 @@
     <img src="https://img.shields.io/badge/🔍_Master_Algorithmic_Index-Search_All_587%2B_Paradigms_(794_Modules)-0077B5?style=for-the-badge&logo=github&logoColor=white" alt="Master Algorithmic Index" />
   </a>&nbsp;
   <a href="https://myonathanlinkedin.github.io/constellation.html">
-    <img src="https://img.shields.io/badge/🌌_3D_Knowledge_Graph-Explore_794_Stars_%26_387_Pulsars-7C3AED?style=for-the-badge&logo=webgl&logoColor=white" alt="Explore 3D Celestial Knowledge Graph" />
+    <img src="https://img.shields.io/badge/🌌_3D_Knowledge_Graph-Explore_794_Stars_%26_388_Pulsars-7C3AED?style=for-the-badge&logo=webgl&logoColor=white" alt="Explore 3D Celestial Knowledge Graph" />
   </a>&nbsp;
   <a href="https://myonathanlinkedin.github.io/mecha.html">
     <img src="https://img.shields.io/badge/🤖_3D_Gundam--Like_Hangar-Autonomous_3D_Lab-EA580C?style=for-the-badge&logo=blender&logoColor=white" alt="3D Gundam-Like Mecha Engineering Hangar" />
   </a>
 </p>
 
-> 💡 **Portfolio Metric Transparency:** **587+** represents unique foundational CS paradigms (the **`+`** denotes an active autonomous research pipeline continuously ingesting new algorithms). These paradigms expand into **794** cross-language implementations cataloged in the [Master Index](https://github.com/myonathanlinkedin/polyglot-systems-index), **794** verified compilable codebases across 14 dedicated repositories (~56-57 production builds per language repository, e.g., [`rust-algorithms`](https://github.com/myonathanlinkedin/rust-algorithms) with 58 builds), and **387** empirical PDF research papers.
+> 💡 **Portfolio Metric Transparency:** **587+** represents unique foundational CS paradigms (the **`+`** denotes an active autonomous research pipeline continuously ingesting new algorithms). These paradigms expand into **794** cross-language implementations cataloged in the [Master Index](https://github.com/myonathanlinkedin/polyglot-systems-index), **794** verified compilable codebases across 14 dedicated repositories (~56-57 production builds per language repository, e.g., [`rust-algorithms`](https://github.com/myonathanlinkedin/rust-algorithms) with 58 builds), and **388** empirical PDF research papers.
 
 | Architecture Domain | Key Implemented Systems & Primitives | Core Toolchains |
 | :--- | :--- | :---: |
 | ⚡ **Low-Latency & Memory Systems** | • <b>Advances and Open Problems in Federated Learning</b><br/>• <b>Ward’s Hierarchical Agglomerative Clustering Method</b><br/>• <b>RRR-SMR: Reduce, Reuse, Recycle: Better Methods for Practical Lock-Free Data ...</b> | [`C`](https://github.com/myonathanlinkedin/c-lowlevel-systems) • [`C++`](https://github.com/myonathanlinkedin/cpp-systems-core) • [`Zig`](https://github.com/myonathanlinkedin/zig-systems-lab) |
 | 🌐 **Distributed Consensus & State** | • <b>The ethics of algorithms: Mapping the debate</b><br/>• <b>Reinforced practical Byzantine fault tolerance consensus protocol for cyber p...</b><br/>• <b>Distributed snapshots: determining global states of distributed systems</b> | [`Go`](https://github.com/myonathanlinkedin/go-concurrency-lab) • [`Rust`](https://github.com/myonathanlinkedin/rust-algorithms) • [`Java`](https://github.com/myonathanlinkedin/java-enterprise-patterns) |
 | 🏢 **Enterprise Systems & Cloud Backends** | • <b>Algorithms with predictions</b><br/>• <b>Sampling-based algorithms for optimal motion planning</b><br/>• <b>The emerging field of signal processing on graphs</b> | [`C# (.NET)`](https://github.com/myonathanlinkedin/csharp-enterprise-lab) • [`Java`](https://github.com/myonathanlinkedin/java-enterprise-patterns) • [`PHP`](https://github.com/myonathanlinkedin/php-backend-core) |
-| 📱 **Modern Client Systems & Reactive Runtimes** | • <b>Mash: fast genome and metagenome distance estimation using MinHash</b><br/>• <b>A review on genetic algorithm: past, present, and future</b><br/>• <b>Information-based Invariance, Equivariance, and Expressivity for Graph Neural...</b> | [`Swift`](https://github.com/myonathanlinkedin/swift-systems-lab) • [`Kotlin`](https://github.com/myonathanlinkedin/kotlin-systems-core) • [`TypeScript`](https://github.com/myonathanlinkedin/typescript-design-patterns) |
+| 📱 **Modern Client Systems & Reactive Runtimes** | • <b>A review on genetic algorithm: past, present, and future</b><br/>• <b>Information-based Invariance, Equivariance, and Expressivity for Graph Neural...</b><br/>• <b>Edge-Disjoint Stable Matchings in the Stable Roommates Problem: A Complexity ...</b> | [`Swift`](https://github.com/myonathanlinkedin/swift-systems-lab) • [`Kotlin`](https://github.com/myonathanlinkedin/kotlin-systems-core) • [`TypeScript`](https://github.com/myonathanlinkedin/typescript-design-patterns) |
 | 🧠 **Computational Systems & Discrete Mathematics** | • <b>Linearizability: a correctness condition for concurrent objects</b><br/>• <b>Finding Structure with Randomness: Probabilistic Algorithms for Constructing ...</b><br/>• <b>(Almost) matrix‐free solver for piecewise linear functions in abs‐normal form</b> | [`Python`](https://github.com/myonathanlinkedin/python-advanced-lab) • [`Ruby`](https://github.com/myonathanlinkedin/ruby-algorithms-lab) • [`Haskell`](https://github.com/myonathanlinkedin/haskell-functional-core) |
 
 ---
