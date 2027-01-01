@@ -30,7 +30,7 @@
 
 <div align="center">
 
-> 💡 **Mini Paper Series (396 Published Papers)**: Daily research notes and empirical PDF benchmarks analyzing systems architecture, concurrency models, and algorithmic performance across 14 languages.
+> 💡 **Mini Paper Series (397 Published Papers)**: Daily research notes and empirical PDF benchmarks analyzing systems architecture, concurrency models, and algorithmic performance across 14 languages.
 
 <br/>
 
@@ -48,13 +48,13 @@
 
 <p align="center">
   <a href="https://github.com/myonathanlinkedin/polyglot-systems-index"><img src="https://img.shields.io/badge/🔍_Master_Algorithmic_Index-Search_All_592%2B_Paradigms_(799_Modules)-0077B5?style=for-the-badge&logo=github&logoColor=white" alt="Master Algorithmic Index" /></a>&nbsp;
-  <a href="https://myonathanlinkedin.github.io/constellation.html"><img src="https://img.shields.io/badge/🌌_3D_Knowledge_Graph-Explore_799_Stars_%26_396_Pulsars-7C3AED?style=for-the-badge&logo=webgl&logoColor=white" alt="Explore 3D Celestial Knowledge Graph" /></a>&nbsp;
+  <a href="https://myonathanlinkedin.github.io/constellation.html"><img src="https://img.shields.io/badge/🌌_3D_Knowledge_Graph-Explore_799_Stars_%26_397_Pulsars-7C3AED?style=for-the-badge&logo=webgl&logoColor=white" alt="Explore 3D Celestial Knowledge Graph" /></a>&nbsp;
   <a href="https://myonathanlinkedin.github.io/mecha.html"><img src="https://img.shields.io/badge/🤖_3D_Gundam--Like_Hangar-Autonomous_3D_Lab-EA580C?style=for-the-badge&logo=webgl&logoColor=white" alt="3D Gundam-Like Mecha Engineering Hangar" /></a>&nbsp;
   <a href="https://myonathanlinkedin.github.io/office.html"><img src="https://img.shields.io/badge/🏢_3D_Virtual_Office-24%2F7_Autonomous_Lab-059669?style=for-the-badge&logo=webgl&logoColor=white" alt="3D Virtual Office Autonomous Lab" /></a>&nbsp;
   <a href="https://myonathanlinkedin.github.io/jakarta.html"><img src="https://img.shields.io/badge/🌆_3D_Jakarta_Digital_Twin-Blender_5.3_Urban_Sim-0284C7?style=for-the-badge&logo=blender&logoColor=white" alt="3D Jakarta Digital Twin" /></a>
 </p>
 
-> 💡 **Portfolio Metric Transparency:** **592+** represents unique foundational CS paradigms (the **`+`** denotes an active autonomous research pipeline continuously ingesting new algorithms). These paradigms expand into **799** cross-language implementations cataloged in the [Master Index](https://github.com/myonathanlinkedin/polyglot-systems-index), **799** verified compilable codebases across 14 dedicated repositories (~57-58 production builds per language repository, e.g., [`rust-algorithms`](https://github.com/myonathanlinkedin/rust-algorithms) with 59 builds), and **396** empirical PDF research papers.
+> 💡 **Portfolio Metric Transparency:** **592+** represents unique foundational CS paradigms (the **`+`** denotes an active autonomous research pipeline continuously ingesting new algorithms). These paradigms expand into **799** cross-language implementations cataloged in the [Master Index](https://github.com/myonathanlinkedin/polyglot-systems-index), **799** verified compilable codebases across 14 dedicated repositories (~57-58 production builds per language repository, e.g., [`rust-algorithms`](https://github.com/myonathanlinkedin/rust-algorithms) with 59 builds), and **397** empirical PDF research papers.
 
 | Architecture Domain | Key Implemented Systems & Primitives | Core Toolchains |
 | :--- | :--- | :---: |
