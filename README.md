@@ -30,7 +30,7 @@
 
 <div align="center">
 
-> 💡 **Mini Paper Series (407 Published Papers)**: Daily research notes and empirical PDF benchmarks analyzing systems architecture, concurrency models, and algorithmic performance across 14 languages.
+> 💡 **Mini Paper Series (408 Published Papers)**: Daily research notes and empirical PDF benchmarks analyzing systems architecture, concurrency models, and algorithmic performance across 14 languages.
 
 <br/>
 
@@ -47,22 +47,22 @@
 ### 🔬 Systems Architecture & Core Domains
 
 <p align="center">
-  <a href="https://github.com/myonathanlinkedin/polyglot-systems-index"><img src="https://img.shields.io/badge/🔍_Master_Algorithmic_Index-Search_All_600%2B_Paradigms_(807_Modules)-0077B5?style=for-the-badge&logo=github&logoColor=white" alt="Master Algorithmic Index" /></a>&nbsp;
-  <a href="https://myonathanlinkedin.github.io/constellation.html"><img src="https://img.shields.io/badge/🌌_3D_Knowledge_Graph-Explore_807_Stars_%26_407_Pulsars-7C3AED?style=for-the-badge&logo=webgl&logoColor=white" alt="Explore 3D Celestial Knowledge Graph" /></a>&nbsp;
+  <a href="https://github.com/myonathanlinkedin/polyglot-systems-index"><img src="https://img.shields.io/badge/🔍_Master_Algorithmic_Index-Search_All_599%2B_Paradigms_(806_Modules)-0077B5?style=for-the-badge&logo=github&logoColor=white" alt="Master Algorithmic Index" /></a>&nbsp;
+  <a href="https://myonathanlinkedin.github.io/constellation.html"><img src="https://img.shields.io/badge/🌌_3D_Knowledge_Graph-Explore_806_Stars_%26_408_Pulsars-7C3AED?style=for-the-badge&logo=webgl&logoColor=white" alt="Explore 3D Celestial Knowledge Graph" /></a>&nbsp;
   <a href="https://myonathanlinkedin.github.io/mecha.html"><img src="https://img.shields.io/badge/🤖_3D_Gundam--Like_Hangar-Autonomous_3D_Lab-EA580C?style=for-the-badge&logo=webgl&logoColor=white" alt="3D Gundam-Like Mecha Engineering Hangar" /></a>&nbsp;
   <a href="https://myonathanlinkedin.github.io/office.html"><img src="https://img.shields.io/badge/🏢_3D_Virtual_Office-24%2F7_Autonomous_Lab-059669?style=for-the-badge&logo=webgl&logoColor=white" alt="3D Virtual Office Autonomous Lab" /></a>&nbsp;
   <a href="https://myonathanlinkedin.github.io/jakarta.html"><img src="https://img.shields.io/badge/🌆_3D_Jakarta_Digital_Twin-Blender_5.3_Urban_Sim-0284C7?style=for-the-badge&logo=blender&logoColor=white" alt="3D Jakarta Digital Twin" /></a>
 </p>
 
-> 💡 **Portfolio Metric Transparency:** **600+** represents unique foundational CS paradigms (the **`+`** denotes an active autonomous research pipeline continuously ingesting new algorithms). These paradigms expand into **807** cross-language implementations cataloged in the [Master Index](https://github.com/myonathanlinkedin/polyglot-systems-index), **807** verified compilable codebases across 14 dedicated repositories (~57-58 production builds per language repository, e.g., [`rust-algorithms`](https://github.com/myonathanlinkedin/rust-algorithms) with 59 builds), and **407** empirical PDF research papers.
+> 💡 **Portfolio Metric Transparency:** **599+** represents unique foundational CS paradigms (the **`+`** denotes an active autonomous research pipeline continuously ingesting new algorithms). These paradigms expand into **806** cross-language implementations cataloged in the [Master Index](https://github.com/myonathanlinkedin/polyglot-systems-index), **806** verified compilable codebases across 14 dedicated repositories (~57-58 production builds per language repository, e.g., [`rust-algorithms`](https://github.com/myonathanlinkedin/rust-algorithms) with 59 builds), and **408** empirical PDF research papers.
 
 | Architecture Domain | Key Implemented Systems & Primitives | Core Toolchains |
 | :--- | :--- | :---: |
-| ⚡ **Low-Latency & Memory Systems** | • <b>Lock-Free Transactional Transformation for Linked Data Structures</b><br/>• <b>Research of Register Pressure Aware Loop Unrolling Optimizations for Compiler</b><br/>• <b>MICA: A Holistic Approach to Fast In-Memory Key-Value Storage</b> | [`C`](https://github.com/myonathanlinkedin/c-lowlevel-systems) • [`C++`](https://github.com/myonathanlinkedin/cpp-systems-core) • [`Zig`](https://github.com/myonathanlinkedin/zig-systems-lab) |
+| ⚡ **Low-Latency & Memory Systems** | • <b>Research of Register Pressure Aware Loop Unrolling Optimizations for Compiler</b><br/>• <b>MICA: A Holistic Approach to Fast In-Memory Key-Value Storage</b><br/>• <b>Forgetful Forests: Data Structures for Machine Learning on Streaming Data und...</b> | [`C`](https://github.com/myonathanlinkedin/c-lowlevel-systems) • [`C++`](https://github.com/myonathanlinkedin/cpp-systems-core) • [`Zig`](https://github.com/myonathanlinkedin/zig-systems-lab) |
 | 🌐 **Distributed Consensus & State** | • <b>Distributed Fault-Tolerant Consensus Protocol for Fuzzy Multi-Agent Systems</b><br/>• <b>Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disag...</b><br/>• <b>Federated database systems for managing distributed, heterogeneous, and auton...</b> | [`Go`](https://github.com/myonathanlinkedin/go-concurrency-lab) • [`Rust`](https://github.com/myonathanlinkedin/rust-algorithms) • [`Java`](https://github.com/myonathanlinkedin/java-enterprise-patterns) |
 | 🏢 **Enterprise Systems & Cloud Backends** | • <b>Efficiently computing static single assignment form and the control dependenc...</b><br/>• <b>Algorithms with predictions</b><br/>• <b>Sampling-based algorithms for optimal motion planning</b> | [`C# (.NET)`](https://github.com/myonathanlinkedin/csharp-enterprise-lab) • [`Java`](https://github.com/myonathanlinkedin/java-enterprise-patterns) • [`PHP`](https://github.com/myonathanlinkedin/php-backend-core) |
 | 📱 **Modern Client Systems & Reactive Runtimes** | • <b>Linearizability: a correctness condition for concurrent objects</b><br/>• <b>Typical T‐Free Graphs</b><br/>• <b>Planar realizations of degree sequences at the sparse boundary and beyond</b> | [`Swift`](https://github.com/myonathanlinkedin/swift-systems-lab) • [`Kotlin`](https://github.com/myonathanlinkedin/kotlin-systems-core) • [`TypeScript`](https://github.com/myonathanlinkedin/typescript-design-patterns) |
-| 🧠 **Computational Systems & Discrete Mathematics** | • <b>ZeroCDC: One-to-Many Database Replication Without a Change Log</b><br/>• <b>Optimization of sparse matrix-vector multiplication on emerging multicore pla...</b><br/>• <b>A Hybrid Spatial Indexing Structure of Massive Point Cloud Based on Octree an...</b> | [`Python`](https://github.com/myonathanlinkedin/python-advanced-lab) • [`Ruby`](https://github.com/myonathanlinkedin/ruby-algorithms-lab) • [`Haskell`](https://github.com/myonathanlinkedin/haskell-functional-core) |
+| 🧠 **Computational Systems & Discrete Mathematics** | • <b>Optimization of sparse matrix-vector multiplication on emerging multicore pla...</b><br/>• <b>A Hybrid Spatial Indexing Structure of Massive Point Cloud Based on Octree an...</b><br/>• <b>The program dependence graph and its use in optimization</b> | [`Python`](https://github.com/myonathanlinkedin/python-advanced-lab) • [`Ruby`](https://github.com/myonathanlinkedin/ruby-algorithms-lab) • [`Haskell`](https://github.com/myonathanlinkedin/haskell-functional-core) |
 
 ---
 
